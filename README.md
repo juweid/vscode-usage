@@ -2,7 +2,7 @@
 
 This workspace contains small scripts to aggregate **oaicopilot** JSONL logs into a single usage/cost report and to visualize the result.
 
-* `usage_report_from_folder.py` aggregates all matching JSONL log files in a folder.
+* `usage_report.py` aggregates all matching JSONL log files in a folder.
 * `visualize_usage_report.py` turns a generated `usage-report.json` into an interactive HTML chart.
 
 Usage cost calculation is based on `usage.report` events only (failed requests are not charged).
